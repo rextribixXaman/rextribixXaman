@@ -1,53 +1,164 @@
 
+<!-- ================= HERO SECTION ================= -->
+
 <div align="center">
 
-# 👋 Hi, I'm Aman Kumar Dhiman
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:2424A8,100:00D4FF&height=220&section=header&text=Aman%20Kumar%20Dhiman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=16" width="100%" />
 
-### Java Backend Developer | AI & Software Engineering
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Java+%7C+Spring+Boot+%7C+MySQL;Data+Structures+%26+Algorithms;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Real+Projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+Learner;DSA+Problem+Solver;Building+Real+World+Projects" />
+<br/>
+
+<a href="https://github.com/rextribixXaman">
+<img src="https://komarev.com/ghpvc/?username=rextribixXaman&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+</a>
 
 </div>
 
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE | Amity University, Noida (2028)
-- 💻 Interested in Backend Development and AI
-- 🚀 Building applications using Java and Spring Boot
-- 🧠 Practicing Data Structures and Algorithms
-- 📚 Learning Backend Architecture and System Design
+```java
+public class Aman {
+
+    String name = "Aman Kumar Dhiman";
+    String education = "B.Tech CSE - 2028";
+    String university = "Amity University, Noida";
+
+    String[] interests = {
+        "Backend Development",
+        "Artificial Intelligence",
+        "Problem Solving",
+        "Software Engineering"
+    };
+
+    String[] currentlyLearning = {
+        "Java",
+        "Spring Boot",
+        "Data Structures & Algorithms",
+        "System Design"
+    };
+
+    void goal() {
+        System.out.println(
+            "Building impactful software and becoming a better engineer every day."
+        );
+    }
+}
+```
+
+- 🎓 Computer Science undergraduate
+- 💻 Focused on Java backend development
+- 🚀 Building practical software applications
+- 🧠 Improving problem-solving through DSA
+- 🤖 Exploring AI and LLM technologies
 
 ---
 
-## ⚡ Tech Stack
+<!-- ================= TECH STACK ================= -->
+
+## ⚡ Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,spring,mysql,git,github,idea,vscode,html,css,js" />
+### Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=spring,mysql,hibernate" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman" />
+
+### Web Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
 </div>
 
 ---
 
+<!-- ================= PROJECTS ================= -->
+
 ## 🚀 Featured Projects
 
-| Project | Description | Technology |
-|---|---|---|
-| Student Management System | Student record management | Java, MySQL |
-| Sentiment Analysis | Social media sentiment classification | Python, ML |
-| DevPulse | Backend REST API project | Spring Boot |
+<table>
+<tr>
+<td width="50%">
+
+### 🔹 DevPulse
+
+Backend development project.
+
+- REST API development
+- Spring Boot
+- Backend architecture
+
+**Stack:** Java, Spring Boot
+
+</td>
+<td width="50%">
+
+### 🔹 Student Management System
+
+A student record management application.
+
+- Add and manage students
+- Database connectivity
+- CRUD operations
+
+**Stack:** Java, JDBC, MySQL
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🔹 Sentiment Analysis
+
+Social media sentiment classification.
+
+- Text preprocessing
+- Machine learning
+- Model evaluation
+
+**Stack:** Python, ML
+
+</td>
+<td width="50%">
+
+### 🔹 DSA Practice
+
+Algorithm and problem-solving practice.
+
+- Arrays and strings
+- Trees and heaps
+- Graphs and dynamic programming
+
+**Stack:** Java
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rextribixXaman&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rextribixXaman&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rextribixXaman&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rextribixXaman&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -57,16 +168,42 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=rextribixXaman&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=rextribixXaman&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
 ---
 
+## 🐍 Contribution Graph
+
 <div align="center">
 
-### 💡 Code. Learn. Build. Repeat.
+<img src="https://raw.githubusercontent.com/rextribixXaman/rextribixXaman/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
 
-⭐ Thanks for visiting my profile!
+</div>
+
+---
+
+<!-- ================= CURRENT FOCUS ================= -->
+
+## 🎯 Current Focus
+
+- Mastering Java Collections and DSA
+- Building backend applications with Spring Boot
+- Learning REST API design and database architecture
+- Exploring AI-powered applications
+- Improving problem-solving skills
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### 💬 Developer Mindset
+
+**Learn. Build. Debug. Improve. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:2424A8,100:090979&height=120&section=footer" width="100%" />
 
 </div>
