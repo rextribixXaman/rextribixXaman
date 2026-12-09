@@ -13,6 +13,12 @@
 <img src="https://komarev.com/ghpvc/?username=rextribixXaman&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </a>
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:2424A8,100:00D4FF&height=250&section=header&text=Aman%20Kumar%20Dhiman&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
+
+</div>
+
 </div>
 
 ---
