@@ -207,3 +207,34 @@ Algorithm and problem-solving practice.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:2424A8,100:090979&height=120&section=footer" width="100%" />
 
 </div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/aman-kumar-dhiman-bb711a300/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/rextribixXaman">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:akdhiman190@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect & Collaborate!
+
+*Always open to learning, building and connecting with developers.*
+
+</div>
+
