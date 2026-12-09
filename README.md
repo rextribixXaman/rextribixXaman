@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Aman Kumar Dhiman 👋
 
 ### Java Backend Developer | Computer Science Student
